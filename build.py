@@ -195,6 +195,8 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     shutil.copy(ROOT / "static/style.css", OUT / "style.css")
+    if (ROOT / "static/img").exists():
+        shutil.copytree(ROOT / "static/img", OUT / "img", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
     if site.get("domain"):
         (OUT / "CNAME").write_text(site["domain"].strip() + "\n")

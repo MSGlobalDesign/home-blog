@@ -11,6 +11,9 @@ This guide looks at four affordable ways to tame the clutter: three styles of ca
 
 ## Hide the power strip in a cable box
 
+![Illustration of cables hidden behind a TV stand](/home-blog/img/desk2.jpg)
+*Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
+
 A cable management box is a small enclosure with slots on the sides. You set your power strip inside, run the cords out through the slots, and close the lid. The mess goes out of sight, and you can still unplug things.
 
 The [D-Line cable management box](amazon:B00846FO0I) in the small size is listed at 12.75 inches long, 5 inches wide and 4.5 inches tall. The listing says it is made for power strips up to 10.5 inches long, and describes it as a plastic box that hides a power strip and cords with exit slots at the sides. That makes it a simple choice for a desk corner or the space behind a TV stand.
@@ -24,6 +27,9 @@ Who they suit: renters who want a no-drill fix, and anyone with a power strip on
 Honest drawbacks: every listing stresses sizing. If your power strip is bigger than the box, it will not close, so measure length, width and plug height first. Boxes also hold heat in a closed space, so avoid stuffing them full of extra cords and adapters.
 
 ## Add vertical storage with a monitor stand
+
+![Illustration of a tidy desk with a cable box](/home-blog/img/desk1.jpg)
+*Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 Raising a screen frees the desk surface underneath for a keyboard, notebook or small items. A stand with a drawer also gives you a place for pens and chargers.
 

@@ -21,6 +21,9 @@ Who they suit: renters and anyone who wants storage without screws. One drawback
 
 ## Reclaim the space under the bed
 
+![Illustration of under-bed storage](/home-blog/img/bed1.jpg)
+*Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
+
 Under the bed is prime real estate in a small room. Soft-sided containers slide in and out easily and keep seasonal clothes, spare linen or shoes out of sight.
 
 The [storageLAB under-bed storage containers](amazon:B07QXG65QS) come as a two-pack in grey polyester blend. The listing mentions sturdy handles and says they are meant for use under or at the end of the bed, for clothes, comforters and accessories. Because they are fabric, they flex to fit uneven spaces and can be folded flat when empty.
@@ -28,6 +31,9 @@ The [storageLAB under-bed storage containers](amazon:B07QXG65QS) come as a two-p
 Who it suits: anyone with a bed that has clearance underneath. A drawback is that you must measure the gap between floor and bed frame. Bed risers or a low platform frame may stop containers from fitting.
 
 ## Stack up in a narrow footprint
+
+![Illustration of an entryway shoe rack](/home-blog/img/bed2.jpg)
+*Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 If you have a spare corner but no wall space, a vertical shoe rack uses height instead of width.
 
