@@ -76,6 +76,32 @@ def mark_affiliate_anchors(html_text, affiliate_hosts, used_urls):
     return ANCHOR_RE.sub(repl, html_text)
 
 
+
+ASIN_LINK_RE = re.compile(r'<a href="(https://[^"]*?/dp/([A-Z0-9]{10})[^"]*)"')
+
+
+def add_buy_buttons(html_text, products, base):
+    """After the first paragraph that links each Amazon product, add a product card with a buy button."""
+    seen = set()
+    out = []
+    for chunk in re.split(r"(?<=</p>)", html_text):
+        out.append(chunk)
+        m = ASIN_LINK_RE.search(chunk) if chunk.lstrip().startswith("<p>") else None
+        if m and m.group(2) not in seen:
+            url, asin = m.group(1), m.group(2)
+            seen.add(asin)
+            info = (products or {}).get(asin) or {}
+            name = info.get("name", "this product")
+            img = ""
+            if info.get("image"):
+                img = f'<img src="{base}/img/products/{info["image"]}" alt="{name}" loading="lazy">'
+            out.append(
+                f'<div class="buy-card">{img}<div><div class="buy-name">{name}</div>'
+                f'<a class="buy-btn" href="{url}" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a></div></div>'
+            )
+    return "".join(out)
+
+
 def render_markdown(body):
     md = markdown.Markdown(extensions=["tables", "fenced_code", "attr_list", "sane_lists"])
     return md.convert(body)
@@ -95,6 +121,7 @@ def main():
     problems = []
     site = load_yaml("site.yml", {})
     links = load_yaml("data/links.yml", {}) or {}
+    products = load_yaml("data/products.yml", {}) or {}
     site.setdefault("integrations", {})
     base = (site.get("base_path") or "").rstrip("/")
     site_url = (site.get("url") or "").rstrip("/")
@@ -140,6 +167,7 @@ def main():
             body = body.replace("](/", f"]({base}/")  # internal links respect base_path
             body, used = resolve_special_links(body, site, links, problems, path.name)
             html_body = mark_affiliate_anchors(render_markdown(body), affiliate_hosts, used)
+            html_body = add_buy_buttons(html_body, products, base)
             date = to_date(meta["date"])
             posts.append({
                 "slug": path.stem,

@@ -54,3 +54,9 @@ th { background: var(--soft); }
 .site-footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; font-family: system-ui, sans-serif; font-size: .78rem; color: var(--muted); }
 .site-footer a { color: var(--muted); }
 @media (max-width: 600px) { html { font-size: 17px; } h1 { font-size: 1.6rem; } }
+
+.buy-card { display: flex; gap: 1rem; align-items: center; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: .8rem 1rem; margin: 1rem 0 1.4rem; font-family: system-ui, sans-serif; }
+.buy-card img { width: 110px; height: 110px; object-fit: contain; background: #fff; }
+.buy-name { font-size: .85rem; color: var(--muted); margin-bottom: .5rem; }
+.buy-btn { display: inline-block; background: #f0a41c; color: #111 !important; font-weight: 700; padding: .55rem 1.1rem; border-radius: 6px; text-decoration: none !important; font-size: .9rem; }
+.buy-btn:hover { background: #e19a14; }
