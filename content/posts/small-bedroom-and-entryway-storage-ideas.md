@@ -21,7 +21,7 @@ Who they suit: renters and anyone who wants storage without screws. One drawback
 
 ## Reclaim the space under the bed
 
-![Illustration of under-bed storage](/home-blog/img/bed1.jpg)
+![Illustration of under-bed storage](/img/bed1.jpg)
 *Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 Under the bed is prime real estate in a small room. Soft-sided containers slide in and out easily and keep seasonal clothes, spare linen or shoes out of sight.
@@ -32,7 +32,7 @@ Who it suits: anyone with a bed that has clearance underneath. A drawback is tha
 
 ## Stack up in a narrow footprint
 
-![Illustration of an entryway shoe rack](/home-blog/img/bed2.jpg)
+![Illustration of an entryway shoe rack](/img/bed2.jpg)
 *Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 If you have a spare corner but no wall space, a vertical shoe rack uses height instead of width.

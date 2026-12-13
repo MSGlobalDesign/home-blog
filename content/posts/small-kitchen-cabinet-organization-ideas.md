@@ -11,7 +11,7 @@ This guide covers four kinds of organizer that fit small kitchens: a rotating tu
 
 ## Turn dead corners into easy reach with a lazy susan
 
-![Illustration of an organized small kitchen cabinet](/home-blog/img/kitchen1.jpg)
+![Illustration of an organized small kitchen cabinet](/img/kitchen1.jpg)
 *Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 A lazy susan is a round turntable that spins, so you can reach items at the back without pulling everything forward. It is one of the simplest fixes for a deep cabinet or a pantry shelf.
@@ -22,7 +22,7 @@ Who it suits: renters and anyone with a few deep shelves who wants to reorganize
 
 ## Use the back of the door for spices
 
-![Illustration of a spice rack in a small kitchen](/home-blog/img/kitchen2.jpg)
+![Illustration of a spice rack in a small kitchen](/img/kitchen2.jpg)
 *Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 Spices take up a surprising amount of shelf space, and the inside of a cabinet door is often unused. Two different styles show up in the listings.

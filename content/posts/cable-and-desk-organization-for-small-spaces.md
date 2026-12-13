@@ -11,7 +11,7 @@ This guide looks at four affordable ways to tame the clutter: three styles of ca
 
 ## Hide the power strip in a cable box
 
-![Illustration of cables hidden behind a TV stand](/home-blog/img/desk2.jpg)
+![Illustration of cables hidden behind a TV stand](/img/desk2.jpg)
 *Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 A cable management box is a small enclosure with slots on the sides. You set your power strip inside, run the cords out through the slots, and close the lid. The mess goes out of sight, and you can still unplug things.
@@ -28,7 +28,7 @@ Honest drawbacks: every listing stresses sizing. If your power strip is bigger t
 
 ## Add vertical storage with a monitor stand
 
-![Illustration of a tidy desk with a cable box](/home-blog/img/desk1.jpg)
+![Illustration of a tidy desk with a cable box](/img/desk1.jpg)
 *Illustration (AI-generated), not a photo of the exact products. Check the listings for real photos.*
 
 Raising a screen frees the desk surface underneath for a keyboard, notebook or small items. A stand with a drawer also gives you a place for pens and chargers.
