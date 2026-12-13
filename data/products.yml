@@ -1,13 +1,85 @@
-# Research notes for every product the blog recommends.
-# The writer may only state facts that are recorded here with a source.
-#
-# Example:
-# B0XXXXXXXX:
-#   name: "Under-bed storage bins, set of 4"
-#   retailer: amazon
-#   facts:
-#     - "Dimensions listed as 24 x 16 x 6 in (product page)"
-#   source: "https://example.com/where-the-facts-came-from"
-#   checked: "2026-12-10"
-#   used_in: ["small-bedroom-storage-ideas"]
-{}
+# Research notes for every product the blog recommends (facts from Amazon listing text, checked 2026-12-13).
+B0B3WSZ3QP:
+  name: "LANDNEOO Set of 4, 10 Inch Non-Skid Lazy Susan Organizers"
+  retailer: amazon
+  facts: ["Set of 4 turntables", "10 inch diameter", "Plastic, gray", "Listing mentions cabinet, pantry, fridge, vanity and under-sink use"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-kitchen-cabinet-organization-ideas"]
+B095W5WZRS:
+  name: "SpaceAid Spice Rack Organizer for Cabinet Door or Wall Mount (4 Pack)"
+  retailer: amazon
+  facts: ["4 single-tier racks", "Paulownia wood", "Door mount or wall mount", "Shelf weight capacity listed as 40 pounds", "Listing says it comes with 415 spice labels"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-kitchen-cabinet-organization-ideas"]
+B098376KLD:
+  name: "JKsmart 6-Tier Spice Rack Organizer with Door Hook"
+  retailer: amazon
+  facts: ["6 wire shelves, carbon steel", "Wall mounted or over the door", "Two sizes that can be combined", "Listed dimensions 4.7 in D x 16.8 in W x 37.5 in H", "Installed with the included screws"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-kitchen-cabinet-organization-ideas"]
+B0CHNL1JYB:
+  name: "Kitstorack 2 Tier Under Sink Organizer, 2 Pack"
+  retailer: amazon
+  facts: ["2-tier slide-out design with two sliding drawers", "Carbon steel frame", "Comes with 4 suction cups and nano adhesive films for stability", "Sold as a 2 pack in black"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-kitchen-cabinet-organization-ideas"]
+B00846FO0I:
+  name: "D-Line Cable Management Box (Small)"
+  retailer: amazon
+  facts: ["12.75 in L x 5 in W x 4.5 in H", "For power strips up to 10.5 in long", "Plastic box that hides a power strip and cords", "Cable exit slots on the sides"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["cable-and-desk-organization-for-small-spaces"]
+B07Q2SK4JQ:
+  name: "Baskiss Cable Management Box with Wood Lid"
+  retailer: amazon
+  facts: ["12 x 5 x 4.5 inches", "Wood lid", "Listing says it fits only power strips under 11.4 in L x 4.1 in W", "Open slits on both sides pass cords through"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["cable-and-desk-organization-for-small-spaces"]
+B09PL5BP72:
+  name: "Cable Management Box 3 Pack with 33 pc cable accessory set (black)"
+  retailer: amazon
+  facts: ["3 cord organizer boxes", "Includes a 33-piece cable management set", "Made to cover power strips and surge protectors under a desk or on the floor"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["cable-and-desk-organization-for-small-spaces"]
+B09NFQML72:
+  name: "Simple Trending 2-Tier Metal Monitor Stand Riser with Drawer"
+  retailer: amazon
+  facts: ["Metal, 2 tiers with a drawer", "Listed size 16 in W x 10 in D x 6.25 in H", "Listed to hold 33 lbs", "Described as a desk organizer that raises a screen"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["cable-and-desk-organization-for-small-spaces"]
+B08K4N55PC:
+  name: "SAVERHO Over the Door Shoe Organizer, 24 mesh pockets (2 pack)"
+  retailer: amazon
+  facts: ["24 large mesh pockets per organizer", "Listed size 58 x 21 inches", "White, sold as a 2 pack", "Listing mentions shoes, toiletries, snacks and kitchen supplies"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-bedroom-and-entryway-storage-ideas"]
+B01D58DRVC:
+  name: "Simple Houseware 24 Pockets Clear Over the Door Shoe Organizer"
+  retailer: amazon
+  facts: ["24 clear pockets", "Listed size 64 x 19 inches", "4 metal hooks", "Pocket size 4.3 x 9.5 inches, gray fabric"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-bedroom-and-entryway-storage-ideas"]
+B07QXG65QS:
+  name: "storageLAB Under Bed Storage Containers, 2 Pack"
+  retailer: amazon
+  facts: ["Soft-sided containers in a polyester blend, grey", "Sturdy handles", "Listing says for use under or at the end of the bed, for clothes, comforters and accessories"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-bedroom-and-entryway-storage-ideas"]
+B0CL9F1QV5:
+  name: "Kitstorack 8-Tier Vertical Plastic Shoe Rack"
+  retailer: amazon
+  facts: ["8 tiers, polypropylene", "Freestanding and stackable", "Listed size 10.2 in D x 10.9 in W x 42 in H", "Marketed for small closets and tight spaces"]
+  source: "Amazon listing text via search"
+  checked: "2026-12-13"
+  used_in: ["small-bedroom-and-entryway-storage-ideas"]

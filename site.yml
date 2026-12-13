@@ -1,7 +1,7 @@
 # Site settings. Anything marked CHANGE_ME must be filled in before launch
 # (python qa.py --launch checks this).
 
-name: "Vicharpost"
+name: "MS GlobalDesign"
 tagline: "Smart storage and decor ideas for small homes"
 language: en
 
@@ -17,7 +17,7 @@ mode: approve
 articles_per_week: 3
 
 # Affiliate settings
-amazon_tag: "CHANGE_ME"            # your Amazon Associates tracking id, e.g. yourid-20
+amazon_tag: "msglobal07-20"            # your Amazon Associates tracking id, e.g. yourid-20
 amazon_domain: "www.amazon.com"
 affiliate_hosts:                   # any link to these hosts gets rel="sponsored nofollow" and must come through amazon:/aff: links
   - amazon.com
