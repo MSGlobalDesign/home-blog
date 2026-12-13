@@ -9,3 +9,5 @@ Site URL pattern: https://vicharpost.github.io/home-blog/<slug>/   (change if th
 | bed1.jpg | small-bedroom-and-entryway-storage-ideas | Bedroom & Entryway Organization | Small Bedroom Storage Ideas: Under the Bed, Behind the Door |
 | bed2.jpg | small-bedroom-and-entryway-storage-ideas | Bedroom & Entryway Organization | Entryway Storage for Tight Spaces |
 Rules: AI-modified toggle on; descriptions must match the post; no Amazon link on these pins.
+
+Status 2026-12-13: all 6 scheduled on Pinterest (Dec 14 06:00, 08:00, 12:00, 21:00, 23:00 IST and Dec 15 06:00 IST), AI-modified on, boards verified.
