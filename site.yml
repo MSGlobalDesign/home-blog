@@ -5,7 +5,7 @@ name: "MS GlobalDesign"
 tagline: "Smart storage and decor ideas for small homes"
 language: en
 
-url: "https://vicharpost.github.io"   # free address for now; switch to the custom domain (https://vicharpost.com) once it is bought and connected
+url: "https://msglobaldesign.github.io"   # free address for now; switch to the custom domain (https://vicharpost.com) once it is bought and connected
 domain: ""                         # custom domain for the CNAME file; leave empty on the free address
 base_path: "/home-blog"            # needed on the free address; set to "" with a custom domain
 contact_email: "amin.msglobal@gmail.com"

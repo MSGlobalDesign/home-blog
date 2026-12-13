@@ -1,5 +1,5 @@
 # Headline pins for the 3 roundup posts (status: queued, waiting for the site to go live)
-Site URL pattern: https://vicharpost.github.io/home-blog/<slug>/   (change if the domain changes)
+Site URL pattern: https://msglobaldesign.github.io/home-blog/<slug>/   (change if the domain changes)
 | image | links to post slug | board | title |
 |---|---|---|---|
 | kitchen1.jpg | small-kitchen-cabinet-organization-ideas | Kitchen Organization for Small Kitchens | Small Kitchen Cabinet Fixes: 4 Organizers That Save Space |
