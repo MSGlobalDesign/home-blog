@@ -60,3 +60,8 @@ th { background: var(--soft); }
 .buy-name { font-size: .85rem; color: var(--muted); margin-bottom: .5rem; }
 .buy-btn { display: inline-block; background: #f0a41c; color: #111 !important; font-weight: 700; padding: .55rem 1.1rem; border-radius: 6px; text-decoration: none !important; font-size: .9rem; }
 .buy-btn:hover { background: #e19a14; }
+
+.buy-card.has-img { flex-direction: column; align-items: flex-start; }
+.buy-card.has-img img { width: 100%; max-width: 380px; height: auto; object-fit: cover; border-radius: 6px; }
+
+.buy-cap { font-size: .8rem; font-style: italic; color: #6b6b6b; margin: -4px 0 6px; }

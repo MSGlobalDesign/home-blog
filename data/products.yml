@@ -21,6 +21,7 @@ B098376KLD:
   checked: "2026-12-13"
   used_in: ["small-kitchen-cabinet-organization-ideas"]
 B0CHNL1JYB:
+  image: sink1.jpg
   name: "Kitstorack 2 Tier Under Sink Organizer, 2 Pack"
   retailer: amazon
   facts: ["2-tier slide-out design with two sliding drawers", "Carbon steel frame", "Comes with 4 suction cups and nano adhesive films for stability", "Sold as a 2 pack in black"]
@@ -83,3 +84,43 @@ B0CL9F1QV5:
   source: "Amazon listing text via search"
   checked: "2026-12-13"
   used_in: ["small-bedroom-and-entryway-storage-ideas"]
+B086G7QX2K:
+  image: closet1.jpg
+  name: "GRANNY SAYS 3-Shelf Hanging Closet Organizer"
+  retailer: amazon
+  facts: ["3 shelves, fabric (300D oxford), washable and foldable", "About 12 in x 12 in x 29.5 in", "Hangs on the closet rod, no assembly", "Comes with 2 metal hooks and 3 bottom inserts", "Listed capacity about 5 lb per shelf", "Ash gray"]
+  source: "Product listing text on resale/aggregator pages (desertcart) via search"
+  checked: "2026-12-14"
+  used_in: ["small-closet-organization-ideas"]
+B0FHLLGWNK:
+  image: closet2.jpg
+  name: "GORILLA GRIP Over The Door Organizer, 5 Deep Shelves, Gray"
+  retailer: amazon
+  facts: ["5 shelves, each about 15 in wide x 11 in high x 6.5 in deep", "3 padded hooks to protect the door", "Fabric with mesh side pockets per reviewers' descriptions", "Listing mentions bedrooms, bathrooms, dorms and small spaces", "Overall size about 58 x 15 inches"]
+  source: "Listing text on Walmart and a reviewer article (Apartment Therapy) via search"
+  checked: "2026-12-14"
+  used_in: ["small-closet-organization-ideas"]
+B01G3WS3PW:
+  image: closet3.jpg
+  name: "Utopia Home Velvet Hangers, 50 Pack"
+  retailer: amazon
+  facts: ["50 pack", "Non-slip flocked velvet", "360 degree swivel hook", "Shoulder notches for straps", "Each hanger listed as holding up to about 10 lb"]
+  source: "Product listing text on aggregator pages (desertcart) via search"
+  checked: "2026-12-14"
+  used_in: ["small-closet-organization-ideas"]
+B091FXLMS8:
+  image: light1.jpg
+  name: "Kasa Smart Plug Mini 15A, 4-Pack (EP10P4)"
+  retailer: amazon
+  facts: ["4 plugs", "Works with Alexa and Google Assistant", "2.4 GHz Wi-Fi only, no hub needed", "Up to 15 amps, 1800 watts", "Kasa Smart app control, scheduling and away mode", "120V only", "2-year warranty"]
+  source: "Listing text on retailer pages (Newegg, B&H, desertcart) via search"
+  checked: "2026-12-14"
+  used_in: ["smart-plug-and-desk-lamp-ideas-for-small-rooms"]
+B0963J2CQ7:
+  image: light3.jpg
+  name: "Lepro LED Desk Lamp with USB Charging Port"
+  retailer: amazon
+  facts: ["Built-in USB charging port", "Dimmable with touch control", "Several color modes and brightness levels (exact numbers vary by version)", "Listed as eye-caring diffused light"]
+  source: "Retailer and brand page text via search"
+  checked: "2026-12-14"
+  used_in: ["smart-plug-and-desk-lamp-ideas-for-small-rooms"]

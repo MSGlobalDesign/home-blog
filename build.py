@@ -94,9 +94,9 @@ def add_buy_buttons(html_text, products, base):
             name = info.get("name", "this product")
             img = ""
             if info.get("image"):
-                img = f'<img src="{base}/img/products/{info["image"]}" alt="{name}" loading="lazy">'
+                img = f'<img src="{base}/img/{info["image"]}" alt="{name} (AI-generated illustration)" loading="lazy"><div class="buy-cap">AI-generated illustration, not a photo of this exact product.</div>'
             out.append(
-                f'<div class="buy-card">{img}<div><div class="buy-name">{name}</div>'
+                f'<div class="buy-card{" has-img" if img else ""}">{img}<div><div class="buy-name">{name}</div>'
                 f'<a class="buy-btn" href="{url}" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a></div></div>'
             )
     return "".join(out)
