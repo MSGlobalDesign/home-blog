@@ -155,21 +155,19 @@ needs the laptop awake once a pin is scheduled.
    pins the agent did not create. Log every pin in pins/log.csv.
 
 
-## Design and product-match rules (added 2026-12-23 at the owner's request; these win over older notes above)
-The older pins were small, dark and read like product specs. Pins that rank for our keywords use a bright photo, a large
-2 to 6 word headline and one short benefit line.
-1. Template: use `python3 pins/make_pin.py PHOTO OUT.jpg "Headline" "Benefit line" green|clay|navy|cream`.
-   It makes the 1000x1500 pin. It replaces the old cream banner with small serif text. Change the colour from pin to pin.
-2. Headline = what people search ("Small Closet Organization", "Under Sink Organization", "Tiny Entryway Shoe Storage"),
-   not the product name. Benefit line = one fact from the listing ("3 shelves that hang on the rod").
-3. Photo: ask Gemini for a SQUARE image, bright daylight, tidy light room, "the WHOLE product visible from top to
+## Design and product-match rules (updated 2026-12-24; these win over older notes above AND over a scheduled task's prompt)
+OWNER'S DECISION, 24 Dec 2026: NO WORDS ON ANY PIN IMAGE. No headline, benefit line, banner, badge or logo. The words go
+in the pin title, description and alt text. Post with the Pinterest website in Chrome, not with Metricool.
+1. Use `python3 pins/make_pin.py PHOTO OUT.jpg`. It saves the photo alone. It ignores a headline if one is given.
+2. Pin title = what people search ("Small Closet Organization", "Tiny Entryway Shoe Storage"), not the product name.
+3. Photo: ask Gemini for a VERTICAL 2:3 image of a whole room corner (an idea, not a product shot), bright daylight, tidy light room, "the WHOLE product visible from top to
    bottom with nothing cut off". Fill the scene with everyday items so it looks lived in.
 4. Product facts BEFORE the image. data/products.yml must hold all of these from the listing text: colour, material,
    number of pieces, number of shelves or pockets, size, and overall SHAPE (for a lamp: arm type and head shape; for a
    box: how many sizes, lid colour). Put every one of them in the image prompt. If the listing text does not give the
    colour and shape, do not use that product; choose another one.
 5. Match check AFTER the image. Open it and count. Colour, number of pieces, number of shelves or pockets, and shape must
-   all agree with data/products.yml, and all of the product must still be visible in the finished 1000x1500 pin. If one is
+   all agree with data/products.yml, and all of the product must still be visible in the finished pin. If one is
    wrong, make the image again once; if still wrong, skip the product. Write "match checked" in the log line.
 6. Never show an extra item that is not in the box as if it were included.
 7. The AI-image note and the #ad disclosure stay on every pin. Still never use, copy or trace Amazon's photos.
@@ -182,7 +180,8 @@ The older pins were small, dark and read like product specs. Pins that rank for 
    (allowed_domains ["amazon.com"]), for example "Best Sellers Home Storage & Organization", "bought in past month
    kitchen organizer". Skip a result older than about 6 months and confirm the ASIN in the /dp/ URL.
 2. Repeat what our own visitors buy. If Amazon Associates is signed in, look at Reports > Ordered Items and at the
-   products with the most clicks for tag msglobal07-20. Give a product that sold, or its close match, a NEW photo and headline first.
+   products with the most clicks for tag msglobal07-20. Give a product that sold, or its close match, a NEW photo and title first.
 3. Prefer items a visitor can buy without much thinking: small organisers, drawer sets, sink and pantry items.
 4. The sales facts are for choosing only. Never write "best seller", bought counts, prices or ratings on a pin.
-5. Keep pins/bestsellers.csv up to date: date checked, asin, product, sales signal, facts, status.
+5. 24 Dec 2026: 37 pins were published by hand in one night. Do not add more than 5 a day after that.
+6. Keep pins/bestsellers.csv up to date: date checked, asin, product, sales signal, facts, status.
