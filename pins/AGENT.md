@@ -175,3 +175,14 @@ The older pins were small, dark and read like product specs. Pins that rank for 
 7. The AI-image note and the #ad disclosure stay on every pin. Still never use, copy or trace Amazon's photos.
 8. Known weak matches, do not reuse these photos: B0963J2CQ7 (lamp, arm shape not in our facts), B01G3WS3PW (hangers,
    colour not in our facts).
+
+## Fast sellers first (added 2026-12-23 at the owner's request)
+1. Choose products that sell fast. At least 4 of every 5 new pins must be a product whose Amazon search or listing text
+   says "Best Seller", "Amazon's Choice" or "1K+ bought in past month" or more. Find them with WebSearch
+   (allowed_domains ["amazon.com"]), for example "Best Sellers Home Storage & Organization", "bought in past month
+   kitchen organizer". Skip a result older than about 6 months and confirm the ASIN in the /dp/ URL.
+2. Repeat what our own visitors buy. If Amazon Associates is signed in, look at Reports > Ordered Items and at the
+   products with the most clicks for tag msglobal07-20. Give a product that sold, or its close match, a NEW photo and headline first.
+3. Prefer items a visitor can buy without much thinking: small organisers, drawer sets, sink and pantry items.
+4. The sales facts are for choosing only. Never write "best seller", bought counts, prices or ratings on a pin.
+5. Keep pins/bestsellers.csv up to date: date checked, asin, product, sales signal, facts, status.
