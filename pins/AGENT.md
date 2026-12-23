@@ -153,3 +153,25 @@ needs the laptop awake once a pin is scheduled.
 7. Rules still apply: affiliate link format above, electronics only on boards 6 to 8, only state what the
    listing says (no smart-home compatibility claims), no two pins in a row on the same board, never touch
    pins the agent did not create. Log every pin in pins/log.csv.
+
+
+## Design and product-match rules (added 2026-12-23 at the owner's request; these win over older notes above)
+The older pins were small, dark and read like product specs. Pins that rank for our keywords use a bright photo, a large
+2 to 6 word headline and one short benefit line.
+1. Template: use `python3 pins/make_pin.py PHOTO OUT.jpg "Headline" "Benefit line" green|clay|navy|cream`.
+   It makes the 1000x1500 pin. It replaces the old cream banner with small serif text. Change the colour from pin to pin.
+2. Headline = what people search ("Small Closet Organization", "Under Sink Organization", "Tiny Entryway Shoe Storage"),
+   not the product name. Benefit line = one fact from the listing ("3 shelves that hang on the rod").
+3. Photo: ask Gemini for a SQUARE image, bright daylight, tidy light room, "the WHOLE product visible from top to
+   bottom with nothing cut off". Fill the scene with everyday items so it looks lived in.
+4. Product facts BEFORE the image. data/products.yml must hold all of these from the listing text: colour, material,
+   number of pieces, number of shelves or pockets, size, and overall SHAPE (for a lamp: arm type and head shape; for a
+   box: how many sizes, lid colour). Put every one of them in the image prompt. If the listing text does not give the
+   colour and shape, do not use that product; choose another one.
+5. Match check AFTER the image. Open it and count. Colour, number of pieces, number of shelves or pockets, and shape must
+   all agree with data/products.yml, and all of the product must still be visible in the finished 1000x1500 pin. If one is
+   wrong, make the image again once; if still wrong, skip the product. Write "match checked" in the log line.
+6. Never show an extra item that is not in the box as if it were included.
+7. The AI-image note and the #ad disclosure stay on every pin. Still never use, copy or trace Amazon's photos.
+8. Known weak matches, do not reuse these photos: B0963J2CQ7 (lamp, arm shape not in our facts), B01G3WS3PW (hangers,
+   colour not in our facts).
