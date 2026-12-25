@@ -418,3 +418,31 @@ B085Q4WJGS:
   source: "Amazon listing text via search"
   checked: "2026-12-25"
   used_in: ["pinterest pin"]
+B08R9P9CJL:
+  name: "YIHONG 6 Pack Clear Storage Bins with Handle (Large)"
+  retailer: amazon
+  facts: ["6 same-size clear plastic bins with handles, 11.2 x 7.5 x 6 in."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B00846E7JW:
+  name: "D-Line Cable Management Box (Small, White)"
+  retailer: amazon
+  facts: ["White plastic, 12.75 x 5 in, 3 cable exit slots."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B0BDF8CVBN:
+  name: "MCGOR 10 inch Under Cabinet Lighting 2 Pack (White Light)"
+  retailer: amazon
+  facts: ["2 rechargeable 10 in LED bars, motion sensor, magnetic, 5 dimming levels, white light."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B01N125MU5:
+  name: "SONGMICS 3-Tier Bamboo Shoe Rack Bench (Ink Black)"
+  retailer: amazon
+  facts: ["Ink black bamboo, 3 tiers, 11.3 x 27.6 x 17.8 in, no cushion."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
