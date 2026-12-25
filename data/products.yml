@@ -369,3 +369,52 @@ B0928SRWVZ:
   source: "Amazon listing title via search"
   checked: "2026-12-23"
   used_in: ["pinterest pin"]
+B08ZK5WDWN:
+  name: "Vtopmart Airtight Food Storage Containers 24 pcs (Black)"
+  retailer: amazon
+  facts: ["A 24-piece set of airtight plastic food containers in several sizes, in black.", "The listing says it includes 24 labels, and that the lids are not dishwasher safe."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B0BLSCY6PR:
+  name: "EUDELE Adhesive Shower Caddy 5 Pack (Black)"
+  retailer: amazon
+  facts: ["A 5-pack of black stainless steel shower organizers that stick to the wall with adhesive, no drilling.", "The listing names shampoo, soap and hooks for hanging items."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B0BCVFGN7M:
+  name: "Lifewit 95L Under Bed Storage Containers 4 Pack (Grey)"
+  retailer: amazon
+  facts: ["A 4-pack of grey foldable fabric under bed storage bags with reinforced handles, 95 liters each.", "Listed size is 39 x 19.69 x 7.09 inches."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B0C5DBMYZF:
+  name: "REALINN Under Sink Organizer 2 Tier Pull Out, 2 Pack (Black)"
+  retailer: amazon
+  facts: ["A 2-pack of black metal under sink organizers, each with 2 tiers and a sliding drawer.", "The listing gives an L-shape and a size of 14.2 x 10.6 x 11 inches each."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B07CG2R9ST:
+  name: "Simple Houseware 24 Large Pocket Over the Door Organizer (Gray)"
+  retailer: amazon
+  facts: ["A gray fabric over the door organizer with 24 clear pockets and 4 metal hooks.", "Listed size is 56 x 22.5 inches, with 5 x 9 inch pockets."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B0822D9QQK:
+  name: "WLIVE Tall Fabric Dresser with 8 Drawers (Dark Gray)"
+  retailer: amazon
+  facts: ["A dark gray dresser with 8 fabric drawers, made of wood, steel and fabric.", "Listed size is 11.7 x 31.7 x 38.6 inches."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
+B085Q4WJGS:
+  name: "SONGMICS Cabinet Organizer Shelf Set of 4 (Cloud White, Natural Beige)"
+  retailer: amazon
+  facts: ["A set of 4 stackable, expandable kitchen shelves made of metal and engineered wood, in white and natural beige.", "The listing mentions counters, cabinets and spices."]
+  source: "Amazon listing text via search"
+  checked: "2026-12-25"
+  used_in: ["pinterest pin"]
