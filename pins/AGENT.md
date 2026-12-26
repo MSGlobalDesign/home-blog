@@ -185,3 +185,20 @@ in the pin title, description and alt text. Post with the Pinterest website in C
 4. The sales facts are for choosing only. Never write "best seller", bought counts, prices or ratings on a pin.
 5. 24 Dec 2026: 37 pins were published by hand in one night. Do not add more than 5 a day after that.
 6. Keep pins/bestsellers.csv up to date: date checked, asin, product, sales signal, facts, status.
+7. WHAT TO MAKE NEXT (from the numbers read 26 Dec 2026; replace this list when newer numbers disagree). For a 35-pin week aim for:
+   - 10 home coffee bar pins for small kitchens (pod holders, mug racks, slim coffee carts, counter organizers), board
+     "Kitchen Organization for Small Kitchens". US Pinterest searches for "home coffee bar" were up 100% in a week and 700%
+     in a month, and this account has none.
+   - 9 small entryway and shoe storage pins (narrow benches, slim racks). Best reach so far: narrow shoe bench 661 views.
+   - 8 desk, shelf and wall storage pins (monitor stands, floating shelves). Monitor stand 328 views, white shelves 484.
+   - 8 closet, drawer, spice rack and under-bed pins.
+   Use a DIFFERENT product each time: the 60-day no-repeat rule still applies. Keep at least 4 of 5 fast sellers. If a
+   group has too few verified products, fill from the other groups and say so.
+8. Put a rising US search phrase in the title when it honestly fits the photo: "home coffee bar", "organized aesthetic",
+   "organization aesthetic", "new apartment". Before each weekly batch, read trends.pinterest.com (region United States,
+   interest Home Decor) in Chrome and update these phrases.
+9. NEVER click our own affiliate links, on Pinterest or anywhere. To check a product link, look at the ASIN in the pin's
+   link field. Clicks bunched on 8, 13 and 18 December, days when the pins were being edited, so some may be our own.
+10. Each Monday, before choosing products, read Pinterest Analytics (last 30 days, sort by outbound clicks) and Amazon
+   Associates (clicks, ordered items). Add one line to pins/results.csv. An order counts most, then outbound clicks, then
+   views. Do not call a product a winner on fewer than 5 outbound clicks.
