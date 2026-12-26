@@ -28,6 +28,8 @@ home storage / decor / home-tech niche, linked with the owner's affiliate tag. F
 8. Smart Home Gadgets for Small Spaces - smart plugs, smart bulbs, small sensors, simple home gadgets
 (Boards 6-8 added 2026-12-05. They must exist on Pinterest before use; if a board name is not found
 in Metricool, use the closest older board and note it in the report. Do NOT create boards.)
+9. Books, Journals & Puzzles (made 2026-12-26, owner approved): ONLY for our own Amazon books. Never put
+   other products here, and never use it for the daily or weekly product pins.
 Rotate boards so no board gets 2 pins in a row. Keep roughly 3 of every 4 pins on boards 1-5 until
 the owner says otherwise.
 
